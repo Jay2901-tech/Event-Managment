@@ -45,3 +45,6 @@ A user cannot create review for same event more than once
 
 
 
+---Additionally i have also tried to use celery 
+
+
